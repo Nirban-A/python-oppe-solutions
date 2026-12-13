@@ -44,6 +44,13 @@ OPPE 2 covers **Weeks 1-8** of the Programming in Python course. It builds on OP
 
 <div class="pb-set-grid">
 
+<a class="pb-set-card" href="2026/">
+<div class="pb-set-card-label">2026</div>
+<h3>OPPE 2 - 2026</h3>
+<p>May session</p>
+<span class="pb-badge pb-badge-done">See Solutions</span>
+</a>
+
 <a class="pb-set-card" href="2025/">
 <div class="pb-set-card-label">2025</div>
 <h3>OPPE 2 - 2025</h3>

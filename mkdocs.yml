@@ -275,9 +275,11 @@ nav:
   - OPPE 2:
     - oppe2/index.md
     - 2026:
+      - oppe2/2026/index.md
       - May:
+        - oppe2/2026/may/index.md
         - Set 1:
-          - oppe2/2026/may/set1/oppe2_2026_may_set1_index.md
+          - oppe2/2026/may/set1/index.md
           - S1Q1 · Bike Ride Eligibility: oppe2/2026/may/set1/oppe2_2026_may_1_s1q1.md
           - S1Q2 · Rainfall Alert: oppe2/2026/may/set1/oppe2_2026_may_1_s1q2.md
           - S1Q3 · Deinterleave Even and Odd Indices in String: oppe2/2026/may/set1/oppe2_2026_may_1_s1q3.md
@@ -286,7 +288,7 @@ nav:
           - S3Q1 · Server Network Analysis: oppe2/2026/may/set1/oppe2_2026_may_1_s3q1.md
           - S3Q2 · Count Error Lines in Log File: oppe2/2026/may/set1/oppe2_2026_may_1_s3q2.md
         - Set 2:
-          - oppe2/2026/may/set2/oppe2_2026_may_set2_index.md
+          - oppe2/2026/may/set2/index.md
           - S1Q1 · Balanced Digits: oppe2/2026/may/set2/oppe2_2026_may_2_s1q1.md
           - S1Q2 · Analyze Containers: oppe2/2026/may/set2/oppe2_2026_may_2_s1q2.md
           - S1Q3 · Square the Last Three Numbers in a List: oppe2/2026/may/set2/oppe2_2026_may_2_s1q3.md
@@ -295,7 +297,7 @@ nav:
           - S3Q1 · Website Traffic Analyzer: oppe2/2026/may/set2/oppe2_2026_may_2_s3q1.md
           - S3Q2 · Largest Empty Seat Row: oppe2/2026/may/set2/oppe2_2026_may_2_s3q2.md
         - Set 3:
-          - oppe2/2026/may/set3/oppe2_2026_may_set3_index.md
+          - oppe2/2026/may/set3/index.md
           - S1Q1 · Outer Pair Code: oppe2/2026/may/set3/oppe2_2026_may_3_s1q1.md
           - S1Q2 · Repeat First Half of a Tuple: oppe2/2026/may/set3/oppe2_2026_may_3_s1q2.md
           - S1Q3 · Absolute Difference Between Sum and Sum of Squares: oppe2/2026/may/set3/oppe2_2026_may_3_s1q3.md

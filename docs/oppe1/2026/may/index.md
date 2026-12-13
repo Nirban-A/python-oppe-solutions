@@ -3,19 +3,19 @@
 <div class="pb-set-grid">
 
 <a class="pb-set-card" href="set1/">
-<h3>2026 Jan - Set 1</h3>
+<h3>2026 May - Set 1</h3>
 <p>Problems from Set 1 of the May 2026 exam.</p>
 <span class="pb-badge pb-badge-done">Solutions</span>
 </a>
 
 <a class="pb-set-card" href="set2/">
-<h3>2026 Jan - Set 2</h3>
+<h3>2026 May - Set 2</h3>
 <p>Problems from Set 2 of the May 2026 exam.</p>
 <span class="pb-badge pb-badge-done">Solutions</span>
 </a>
 
 <a class="pb-set-card" href="set3/">
-<h3>2026 Jan - Set 3</h3>
+<h3>2026 May - Set 3</h3>
 <p>Problems from Set 3 of the May 2026 exam.</p>
 <span class="pb-badge pb-badge-done">Solutions</span>
 </a>
